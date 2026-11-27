@@ -1,2 +1,2 @@
-# Template-Json-OmniStore
+# Template Json OmniStore
 coming soon hehe :)
