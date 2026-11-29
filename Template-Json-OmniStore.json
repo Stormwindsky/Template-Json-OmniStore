@@ -19,7 +19,7 @@
       "description": "Replace this entry with your application description.",
       "icon": "📦",
       "official": true,
-      "license": "LGPL-2.1-or-later",
+      "license": "EXAMPLE LICENSE HERE",
       "source_url": "https://github.com/Stormwindsky/Template-Json-OmniStore",
       "author": {
         "name": "Stormwindsky",
