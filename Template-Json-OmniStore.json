@@ -25,6 +25,9 @@
         "name": "Stormwindsky",
         "url": "https://github.com/Stormwindsky"
       },
+      "videos": [
+        "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+      ],
       "downloads": {
         "linux": {
           "url": "https://Stormwindsky.com/app-x86_64.AppImage",
