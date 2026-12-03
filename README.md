@@ -1,2 +1,2 @@
-# Template Json OmniStore
+# Template Json Store-windsky
 coming soon hehe :)
