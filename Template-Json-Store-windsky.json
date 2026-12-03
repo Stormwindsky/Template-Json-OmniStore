@@ -1,14 +1,14 @@
 {
-  "$schema": "https://raw.githubusercontent.com/Stormwindsky/Template-Json-OmniStore/main/schema.json",
+  "$schema": "https://raw.githubusercontent.com/Stormwindsky/Template-Json-Store-windsky/main/schema.json",
   "spdx_license": "0BSD OR MIT-0",
   "store": {
-    "name": "OmniStore Official Template",
-    "description": "Decentralized JSON repository template for OmniStore (0BSD OR MIT-0).",
+    "name": "Store-windsky Official Template",
+    "description": "Decentralized JSON repository template for Store-windsky (0BSD OR MIT-0).",
     "author": {
       "name": "Stormwindsky",
       "url": "https://github.com/Stormwindsky"
     },
-    "template_url": "https://github.com/Stormwindsky/Template-Json-OmniStore"
+    "template_url": "https://github.com/Stormwindsky/Template-Json-Store-windsky"
   },
   "apps": [
     {
@@ -20,7 +20,7 @@
       "icon": "📦",
       "official": true,
       "license": "EXAMPLE LICENSE HERE",
-      "source_url": "https://github.com/Stormwindsky/Template-Json-OmniStore",
+      "source_url": "https://github.com/Stormwindsky/Template-Json-Store-windsky",
       "author": {
         "name": "Stormwindsky",
         "url": "https://github.com/Stormwindsky"
